@@ -1,0 +1,95 @@
+.attendance-layout {
+    display:flex;
+    min-height:100vh;
+    background:#f5f7f6;
+    font-family:"Poppins",sans-serif;
+}
+
+
+/* Main Content */
+
+.attendance-main {
+
+    flex:1;
+
+    min-width:0;
+
+    background:#f5f7f6;
+
+}
+
+
+
+/* Page Content */
+
+.attendance-content {
+
+    padding:25px 35px;
+
+}
+
+
+
+/* Heading */
+
+.page-title {
+
+    margin-bottom:20px;
+
+}
+
+
+.page-title h2 {
+
+    margin:0;
+
+    color:#14532d;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+
+.page-title p {
+
+    margin-top:6px;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+/* Message */
+
+.attendance-message {
+
+    margin-top:20px;
+
+    padding:12px 18px;
+
+    background:#dcfce7;
+
+    color:#166534;
+
+    border-radius:10px;
+
+}
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .attendance-content{
+
+        padding:20px;
+
+    }
+
+}
